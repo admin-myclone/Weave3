@@ -1,0 +1,23 @@
+name: photo_picker
+description: A simple photo picker using PhotoManager
+version: 0.0.1
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  photo_manager:
+  pretty_logger:
+    path: ../pretty_logger
+
+dev_dependencies:
+  flutter_lints:
+  weave_analysis:
+    path: ../weave_analysis
+
+flutter:
+  uses-material-design: true

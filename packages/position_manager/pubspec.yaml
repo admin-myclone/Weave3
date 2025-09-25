@@ -1,0 +1,31 @@
+name: position_manager
+description: Position tracking and management for location-based services
+version: 0.0.1
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  collection:
+  common:
+    path: ../common
+  flutter:
+    sdk: flutter
+  flutter_background_geolocation: ^4.16.10
+  latlong2:
+  leveled_logger:
+    path: ../leveled_logger
+  path:
+  pulse:
+    path: ../pulse
+  rxdart: ^0.27.7
+  vector_math:
+  weave_proto:
+    path: ../weave_proto
+
+dev_dependencies:
+  flutter_lints:
+  weave_analysis:
+    path: ../weave_analysis

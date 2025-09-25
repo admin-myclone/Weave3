@@ -1,0 +1,15 @@
+targets:
+  $default:
+    builders:
+      weave_generators|telemetry:
+        enabled: true
+
+builders:
+  telemetry:
+    target: ":weave_generators"
+    import: "package:weave_generators/builder.dart"
+    builder_factories: ["telemetryBuilder"]
+    build_extensions: { ".dart": [".weave.g.part"] }
+    auto_apply: dependents
+    build_to: cache
+    applies_builders: ["source_gen|combining_builder"]

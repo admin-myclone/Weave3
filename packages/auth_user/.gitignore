@@ -1,0 +1,14 @@
+# Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+# IDEs
+.idea/
+.vscode/
+# Others
+*.iml
+*.log
+*.tmp
+*.swp
+*.DS_Store

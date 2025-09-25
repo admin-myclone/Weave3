@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "835402331554",
+    "project_id": "teak-blueprint-448404-r9",
+    "storage_bucket": "teak-blueprint-448404-r9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835402331554:android:c2921c57d16c4476caeefb",
+        "android_client_info": {
+          "package_name": "com.example.weave3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "835402331554-7olk5nc9m60pru6k80lo6rb1sp9jbl19.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBm2VOK_NF_ezmRFRyJTPHoiTDtz0SLJkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "835402331554-7olk5nc9m60pru6k80lo6rb1sp9jbl19.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "835402331554-v4dth227uk4vrag0uk64nn8skrsmh6bv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "one.mycl.weave"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,14 @@
+name: leveled_logger
+description: "Lightweight leveled & structured logging inspired by Uber's zap."
+version: 0.0.1
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  collection: "^1.17.0"
+
+dev_dependencies:
+  flutter_lints: "^3.0.0"
+  weave_analysis:
+    path: ../weave_analysis

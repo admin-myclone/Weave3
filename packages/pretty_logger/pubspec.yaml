@@ -1,0 +1,25 @@
+name: pretty_logger
+description: "Pretty wrapper for logger"
+version: 0.0.1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl:
+  logger:
+  rxdart:
+
+
+dev_dependencies:
+  flutter_lints:
+  flutter_test:
+    sdk: flutter
+  weave_analysis:
+    path: ../weave_analysis
+
+
+flutter:
+  uses-material-design: true

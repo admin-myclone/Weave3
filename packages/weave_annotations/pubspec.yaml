@@ -1,0 +1,13 @@
+name: weave_annotations
+description: A new Flutter package project.
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.6.2
+  flutter: ">=1.17.0"
+
+dev_dependencies:
+  flutter_lints:
+  weave_analysis:
+    path: ../weave_analysis/

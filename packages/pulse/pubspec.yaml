@@ -1,0 +1,22 @@
+package_name: pulse
+name: pulse
+description: Breathing pulse providers and widgets for Weave3
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_background_geolocation: ^4.16.10
+  leveled_logger:
+    path: ../leveled_logger
+  weave_proto:
+    path: ../weave_proto
+
+dev_dependencies:
+  flutter_lints: ^2.0.0
+  weave_analysis:
+    path: ../weave_analysis

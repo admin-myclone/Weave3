@@ -1,0 +1,26 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    todo: ignore # Skip TODO warnings
+
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/*.pb.dart"
+    - "**/*.pbenum.dart"
+    - "**/*.pbgrpc.dart"
+    - "**/*.pbjson.dart"
+    - "**/*.pbserver.dart"
+
+linter:
+  rules:
+    always_use_package_imports: true # Prevents relative imports
+    prefer_final_locals: true # Encourages immutability
+    prefer_final_fields: true # Encourages immutability
+    unawaited_futures: true # Prevents unhandled futures
+    prefer_const_constructors: true # Encourages constant constructors
+    avoid_print: true # Discourages use of print statements
+    sort_pub_dependencies: true # Sorts the pub dependencies in the pubspec.yaml file
+    directives_ordering: true # Sorts imports within their sections but preserves section order
+    omit_local_variable_types: true # Encourages type inference with final (omit explicit types)

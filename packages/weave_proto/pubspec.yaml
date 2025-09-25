@@ -1,0 +1,14 @@
+name: weave_proto
+environment:
+  sdk: ">=3.2.0"
+
+dependencies:
+  fixnum:
+  grpc:
+  protobuf:
+
+dev_dependencies:
+  build_runner:
+  flutter_lints:
+  weave_analysis:
+    path: ../weave_analysis

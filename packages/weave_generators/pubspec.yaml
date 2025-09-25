@@ -1,0 +1,19 @@
+name: weave_generators
+description: A new Flutter package project.
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.6.2
+  flutter: ">=1.17.0"
+
+dependencies:
+  analyzer:
+  build:
+  source_gen:
+  weave_annotations:
+    path: ../weave_annotations/
+
+dev_dependencies:
+  build_runner:
+  flutter_lints:

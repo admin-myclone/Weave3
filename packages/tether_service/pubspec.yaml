@@ -1,0 +1,19 @@
+name: tether_service
+version: 0.0.1
+publish_to: none
+description: Tether service for backend communication in Weave3
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  auth_user:
+    path: ../auth_user
+  flutter:
+    sdk: flutter
+  grpc:
+  pretty_logger:
+    path: ../pretty_logger
+  uuid:
+  weave_proto:
+    path: ../weave_proto
